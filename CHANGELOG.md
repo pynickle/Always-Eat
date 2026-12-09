@@ -1,3 +1,13 @@
+## [2.1.1](https://github.com/pynickle/Always-Eat/compare/v2.1.0...v2.1.1) (2026-12-09)
+
+### 🐛 Bug Fixes
+
+* allow full-hunger eating via Consumable mixin, add blacklist tag, and update 26.1.2 deps/CI ([35d2e0b](https://github.com/pynickle/Always-Eat/commit/35d2e0b2181a97f4fdee6453b70281e2f69eec0e))
+
+### 🔧 Miscellaneous Changes
+
+* update deps ([b7e136e](https://github.com/pynickle/Always-Eat/commit/b7e136e7e30885578a07f2d6abac565d57ad5eb1))
+
 ## [2.1.0](https://github.com/pynickle/Always-Eat/compare/v2.0.0...v2.1.0) (2026-04-05)
 
 ### ✨ Features
