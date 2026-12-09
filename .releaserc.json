@@ -1,9 +1,17 @@
 {
   "branches": [
-    "master"
+    "26.3"
   ],
   "plugins": [
-    "@semantic-release/commit-analyzer",
+    [
+      "@semantic-release/commit-analyzer",
+      {
+        "preset": "conventionalcommits",
+        "parserOpts": {
+          "noteKeywords": ["BREAKING CHANGE", "BREAKING CHANGES", "BREAKING"]
+        }
+      }
+    ],
     [
       "@semantic-release/release-notes-generator",
       {
@@ -68,7 +76,8 @@
         },
         "modrinth": {
           "project_id": "yasvseig",
-          "version_number": "${ nextRelease.version }+${ loader }"
+          "version_number": "${ nextRelease.version }+${ loader }",
+          "environment": "client_and_server"
         }
       }
     ]
