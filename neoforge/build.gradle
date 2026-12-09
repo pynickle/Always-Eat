@@ -54,6 +54,8 @@ shadowJar {
     mainSpec.sourcePaths.clear()
     from(zipTree(jar.archiveFile))
 
+    exclude "fabric.mod.json"
+
     configurations = [project.configurations.shadowCommon]
     archiveClassifier = null
     from rootProject.file("LICENSE")

@@ -1,6 +1,6 @@
 modLoader = "javafml"
-loaderVersion = "[1,)"
-#issueTrackerURL = ""
+loaderVersion = "[2,)"
+issueTrackerURL = "https://github.com/pynickle/Always-Eat/issues"
 license = "MIT"
 
 [[mods]]
@@ -11,12 +11,19 @@ authors = "ENC_Euphony"
 description = '''
 You can keep eating even when you're full
 '''
-#logoFile = ""
+#iconFile = ""
 
 [[dependencies.always_eat]]
 modId = "neoforge"
 type = "required"
-versionRange = "[26.3-beta,)"
+versionRange = "[26.4-beta,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.always_eat]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.4,27)"
 ordering = "NONE"
 side = "BOTH"
 
