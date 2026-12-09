@@ -22,8 +22,12 @@ Never get caught unable to eat for saturation or food effects just because your 
 ## Installation & Requirements
 
 - **Environment**: Required on both **client** and **server** (singleplayer works out of the box).
-- **Fabric**: Requires [Fabric Loader](https://fabricmc.net/) (`>=0.20.1` on `26.4`) and [Fabric API](https://modrinth.com/mod/fabric-api).
+- **Fabric**: Requires [Fabric Loader](https://fabricmc.net/) (`>=0.20.1` on `26.4`). No Fabric API required.
 - **NeoForge**: Requires [NeoForge](https://neoforged.net/) (`>=26.4-beta` on `26.4`).
+
+## Excluding Specific Items
+
+Modpack authors and players can exclude specific food items from full-hunger eating via the data-driven item tag `#always_eat:blacklist` (`data/always_eat/tags/item/blacklist.json`). Items in this tag fall back to vanilla eating rules.
 
 ## Development & Building
 
