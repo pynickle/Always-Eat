@@ -8,10 +8,11 @@
     "ENC_Euphony"
   ],
   "contact": {
-    "homepage": ""
+    "homepage": "https://modrinth.com/mod/always-eat",
+    "sources": "https://github.com/pynickle/Always-Eat",
+    "issues": "https://github.com/pynickle/Always-Eat/issues"
   },
   "license": "MIT",
-  "icon": "assets/always_eat/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": [
@@ -25,12 +26,8 @@
     "always_eat.mixins.json"
   ],
   "depends": {
-    "fabricloader": ">=0.16.14",
+    "fabricloader": ">=0.20.1",
     "minecraft": "~1.21.1",
-    "java": ">=21",
-    "architectury": ">=13.0.6"
-  },
-  "suggests": {
-    "another-mod": "*"
+    "java": ">=21"
   }
 }
