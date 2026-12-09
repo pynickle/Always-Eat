@@ -1,6 +1,6 @@
 modLoader = "javafml"
-loaderVersion = "[1,)"
-#issueTrackerURL = ""
+loaderVersion = "[2,)"
+issueTrackerURL = "https://github.com/pynickle/Always-Eat/issues"
 license = "MIT"
 
 [[mods]]
@@ -17,6 +17,13 @@ You can keep eating even when you're full
 modId = "neoforge"
 type = "required"
 versionRange = "[26.1.0-beta,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.always_eat]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.1,26.2)"
 ordering = "NONE"
 side = "BOTH"
 

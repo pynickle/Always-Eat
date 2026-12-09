@@ -1,11 +1,12 @@
 {
   "required": true,
   "package": "com.euphony.always_eat.mixin",
-  "compatibilityLevel": "JAVA_21",
+  "compatibilityLevel": "JAVA_25",
   "minVersion": "0.8",
   "client": [
   ],
   "mixins": [
+    "ConsumableMixin"
   ],
   "injectors": {
     "defaultRequire": 1
