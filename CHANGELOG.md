@@ -1,3 +1,13 @@
+## [3.1.1](https://github.com/pynickle/Always-Eat/compare/v3.1.0...v3.1.1) (2026-12-09)
+
+### 🐛 Bug Fixes
+
+* allow full-hunger eating via Consumable mixin and add blacklist tag ([f42a4d2](https://github.com/pynickle/Always-Eat/commit/f42a4d29e305f1e48ae1ee492ccb9bac82e6bc15))
+
+### 🔧 Miscellaneous Changes
+
+* update 26.3 Gradle 9.9.3, deps, tests, gitignore, and release workflow ([0d51399](https://github.com/pynickle/Always-Eat/commit/0d51399d43bcfd79879e01791e0f1de78bc61688))
+
 ## [3.1.0](https://github.com/pynickle/Always-Eat/compare/v3.0.0...v3.1.0) (2026-09-17)
 
 ### ⚠ BREAKING CHANGES
